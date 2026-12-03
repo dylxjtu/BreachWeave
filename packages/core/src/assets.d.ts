@@ -37,3 +37,8 @@ declare module "*/tch-headless" {
     const path: string
     export default path
 }
+
+declare module "*.MD" {
+    const content: string
+    export default content
+}
